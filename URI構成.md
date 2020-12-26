@@ -15,4 +15,5 @@
 | /articles/{id} | Update | 記事更新 |
 | /articles/{id} | Delete | 記事削除 |
 
-あとCRUD処理とか
+コメントとか他のCRUDもある。
+LaravelのResourceを使って実装。
