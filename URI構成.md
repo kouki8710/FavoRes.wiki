@@ -9,10 +9,10 @@
 | ? | Get | ユーザーページ |
 | /articles/ | Get | 記事一覧取得 |
 | /articles/create | Get | 記事作成ページ |
-| /articles | Store | 記事作成 |
-| /articles/{id} | Show | 記事取得 |
-| /articles/{id}/edit | Edit | 記事編集ページ |
-| /articles/{id} | Update | 記事更新 |
+| /articles | Post | 記事作成 |
+| /articles/{id} | Get | 記事取得 |
+| /articles/{id}/edit | Get | 記事編集ページ |
+| /articles/{id} | Put/Patch | 記事更新 |
 | /articles/{id} | Delete | 記事削除 |
 
 コメントとか他のCRUDもある。
