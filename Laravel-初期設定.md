@@ -11,4 +11,15 @@ find laravel-root-directory -type f -exec chmod 640 {} \;
 chmod -R 770 laravel-root-directory/storage/ laravel-root-directory/bootstrap/cache/
 ```
 
+node.js npmのインストール
+```
+apt update && apt upgrade
+apt install -y nodejs npm
+npm install n -g
+n stable
+apt purge -y nodejs npm
+exec $SHELL -l
+node -v
+```
+
 
