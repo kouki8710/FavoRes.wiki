@@ -22,4 +22,7 @@ exec $SHELL -l
 node -v
 ```
 
+laravel jetstream インストール
+```
 
+```
