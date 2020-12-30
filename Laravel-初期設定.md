@@ -33,3 +33,9 @@ php -r "copy('https://readouble.com/laravel/6.x/ja/install-ja-lang-files.php', '
 php -f install-ja-lang.php
 php -r "unlink('install-ja-lang.php');"
 ```
+
+laravelタイムゾーンとロケール設定
+```
+'timezone' => 'Asia/Tokyo', // デフォルトは'UTC'
+'locale' => 'ja', // デフォルトは'en'
+```
