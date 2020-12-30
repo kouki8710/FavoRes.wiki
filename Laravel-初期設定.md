@@ -24,15 +24,19 @@ node -v
 
 laravel jetstream インストール
 ```
-
+composer require laravel/jetstream 
+php artisan jetstream:install inertia  
+npm install && npm run dev
+php artisan migrate  
 ```
 
-jetstream日本語化
+laravel日本語化
 ```
 php -r "copy('https://readouble.com/laravel/6.x/ja/install-ja-lang-files.php', 'install-ja-lang.php');"
 php -f install-ja-lang.php
 php -r "unlink('install-ja-lang.php');"
 ```
+ja.jsonも作成
 
 laravelタイムゾーンとロケール設定
 ```
