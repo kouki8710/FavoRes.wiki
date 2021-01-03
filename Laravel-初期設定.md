@@ -43,3 +43,8 @@ laravelタイムゾーンとロケール設定
 'timezone' => 'Asia/Tokyo', // デフォルトは'UTC'
 'locale' => 'ja', // デフォルトは'en'
 ```
+
+storage/publicにシンボリックリンクを貼る
+```
+php artisan storage:link
+```
